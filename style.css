@@ -1,0 +1,91 @@
+.navbar {
+
+  display: flex;
+  background-color: #3a3a3a;
+  padding: 16px;
+  justify-content: flex-en
+
+}
+
+.nav-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 16px;
+}
+
+.nav-link:hover {
+  background-color: #9E1B32;
+  border-radius: 4px;
+}
+
+.active {
+  border-bottom: 3px solid #9E1B32;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nav-link {
+    padding: 12px 16px;
+    width: 100%;
+  }
+}
+.projects-grid {
+  display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+ gap: 20px;
+  padding: 16px;
+}
+.project-card {
+  background-color: #3a3a3a;
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 6px;
+  text-align: center;
+}
+#contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 480px;
+  padding: 16px;
+}
+ 
+#contactForm input,
+#contactForm select,
+#contactForm textarea {
+  padding: 10px;
+  border: 2px solid #999999;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+ 
+#contactForm input:focus,
+#contactForm textarea:focus {
+  outline: none;
+  border-color: #9E1B32;
+}
+ 
+#contactForm button {
+  background-color: #3a3a3a;
+  color: #ffffff;
+  padding: 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+ 
+#contactForm button:hover {
+  background-color: #9E1B32;
+}
+
+.project-card:hover{background-color: #9E1B32;}
+
+a:focus,
+button:focus {
+  outline: 3px solid #9E1B32;
+  outline-offset: 2px;
+}
